@@ -13,4 +13,7 @@
 * Locked chest
   * Crafted with 1 chest and 1 iron ingot
   * No longer despawns on its own
-  * Obtainable without commands
+  * Can now be obtained naturally
+* Sponge
+  * Can now be obtained naturally
+  * 1/8 chance when fishing to get a sponge
