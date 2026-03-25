@@ -2,7 +2,7 @@
 <h1> Welcome to Hybrid Beta! </h>
 </div>
 
-<h3 align="center"> Features: </h>
+### Features:
 
 * Blocks
 * Mobs
