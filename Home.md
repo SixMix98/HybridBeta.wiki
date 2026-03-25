@@ -4,7 +4,7 @@
 
 ### Features:
 
-* Blocks
-* Mobs
-* Items
-* Additional Changes
+* [Blocks](https://github.com/SixMix98/HybridBeta/wiki/Blocks)
+* [Items](https://github.com/SixMix98/HybridBeta/wiki/Items)
+* [Mobs](https://github.com/SixMix98/HybridBeta/wiki/Mobs)
+* [Other Changes](https://github.com/SixMix98/HybridBeta/wiki/Other-Changes)
