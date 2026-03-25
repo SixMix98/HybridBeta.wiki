@@ -1,4 +1,4 @@
-# Additional Changes
+# Other Changes
 
 * Dead Bushes can be obtained like any other block
 * Ghasts are instantly killed by redirected fireballs
